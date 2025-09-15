@@ -1,0 +1,40 @@
+{
+  "name": "best-reviews-guide-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "NODE_OPTIONS='--inspect' next dev",
+    "build": "next build",
+    "start": "next start",
+    "export": "next export",
+    "generate": "npx tsx generate-sitemap.ts",
+    "lint": "next lint",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "db:init": "ts-node src/app/scripts/insert-product.mjs"
+  },
+  "dependencies": {
+    "@types/pg": "^8.11.10",
+    "bootstrap": "^5.3.3",
+    "dotenv": "^16.4.7",
+    "lucide-react": "^0.475.0",
+    "mongoose": "^8.9.6",
+    "next": "^15.0.4",
+    "pg": "^8.13.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "sass": "^1.81.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.14",
+    "typescript": "^5"
+  },
+  "postinstall": "rm ./node_modules/mongoose/index.d.ts"
+  
+}
